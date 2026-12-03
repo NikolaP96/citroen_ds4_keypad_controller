@@ -37,6 +37,9 @@ The keypad PCB is wired to Arduino inputs. The Arduino and MCP2515 electronics a
 ## CAN investigation
 
 CAN traffic was monitored with **CANhacker**. By observing the network while operating the original infotainment controls, the relevant FMUX message and the payload bits associated with individual controls were identified. The public [PSA CAN documentation](https://autowp.github.io/) was also used as a reference; message 0x122 is identified there as an FMUX-originated message.
+This CAN message is transmitted on CAN-INFO network. High and low CAN lines for this CAN network can be found on a 12 pin blue connector located behind infotainment buttons on actual FMUX ECU.
+CAN-INFO high -> pin 7
+CAN-INFO low -> pin 8
 
 ### CAN parameters
 
