@@ -1,6 +1,7 @@
 # Citroën DS4 OEM Infotainment Keypad Retrofit
 
 An Arduino-based retrofit that makes the original Citroën DS5 infotainment keypad work in a 2012 Citroën DS4. The project reuses the factory-fit location in the DS4 centre console and translates keypad operations into CAN messages understood by the existing infotainment system.
+Pictures of PCB, connectors and actual design available in /pictures
 
 > **Status:** Working implementation installed and tested in the vehicle. This is an independent retrofit, not an official Citroën modification.
 
